@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Royal Cafe – Where Every Cup Tells a Story. Premium handcrafted coffee, fresh food, and a cozy atmosphere in Moshi, Pimpri-Chinchwad, Maharashtra." />
+  <meta name="keywords" content="Royal Cafe, coffee, cafe, Moshi, Pimpri-Chinchwad, Maharashtra, espresso, cappuccino" />
+  <title>Royal Cafe – Where Every Cup Tells a Story</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light-mode">
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-cup">☕</div>
+      <div class="loader-text">Royal Cafe</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Royal Cafe Home">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">Royal Cafe</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode">
+          <span class="toggle-icon" id="toggleIcon">🌙</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home" aria-label="Hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <!-- Floating beans -->
+      <div class="bean bean-1">◉</div>
+      <div class="bean bean-2">◉</div>
+      <div class="bean bean-3">◉</div>
+      <div class="bean bean-4">◉</div>
+      <div class="bean bean-5">◉</div>
+      <div class="bean bean-6">◉</div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">Moshi · Pimpri-Chinchwad</p>
+      <h1 class="hero-heading reveal-up delay-1">Where Every Cup<br/><em>Tells a Story</em></h1>
+      <p class="hero-sub reveal-up delay-2">Handcrafted coffee, honest food, and a space that feels like home. Come as you are — leave feeling better.</p>
+      <div class="hero-btns reveal-up delay-3">
+        <a href="#menu" class="btn btn-primary ripple">View Menu</a>
+        <a href="#visit" class="btn btn-outline">Visit Us</a>
+      </div>
+      <div class="hero-badge reveal-up delay-4">
+        <span class="badge-stars">⭐⭐⭐⭐⭐</span>
+        <span class="badge-text">4.8 on Google · 6+ Reviews</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about" aria-label="About Royal Cafe">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal-left">
+          <div class="about-img-wrap">
+            <div class="about-img-placeholder">
+              <div class="img-art">
+                <div class="cup-art">☕</div>
+                <div class="img-art-text">Est. 2020</div>
+              </div>
+            </div>
+            <div class="about-badge-float glass">
+              <span>🏆</span>
+              <div>
+                <strong>4.8★</strong>
+                <p>Google Rating</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 class="section-heading">A Corner of Calm<br/><em>in Moshi</em></h2>
+          <p class="about-body">Royal Cafe was born from a single idea — that a great cup of coffee and a warm seat can change your whole day. We source fresh, quality ingredients daily and brew every cup with care.</p>
+          <p class="about-body">Whether you're here to work, catch up with a friend, or simply slow down, we're glad you chose us.</p>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <span class="pillar-icon">🌿</span>
+              <p>Fresh Ingredients</p>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon">☕</span>
+              <p>Fresh Brews Daily</p>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon">🛋️</span>
+              <p>Cozy Atmosphere</p>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon">😊</span>
+              <p>Friendly Service</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-row">
+        <div class="stat-card glass reveal-up">
+          <span class="stat-num" data-target="4.8" data-decimal="1">0</span>
+          <span class="stat-unit">★</span>
+          <p class="stat-label">Google Rating</p>
+        </div>
+        <div class="stat-card glass reveal-up delay-1">
+          <span class="stat-num" data-target="6" data-suffix="+">0</span>
+          <p class="stat-label">Happy Reviews</p>
+        </div>
+        <div class="stat-card glass reveal-up delay-2">
+          <span class="stat-icon-large">☕</span>
+          <p class="stat-label">Freshly Brewed Daily</p>
+        </div>
+        <div class="stat-card glass reveal-up delay-3">
+          <span class="stat-icon-large">🛋️</span>
+          <p class="stat-label">Cozy Ambience</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu section" id="menu" aria-label="Our Menu">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">What We Serve</p>
+        <h2 class="section-heading">Our Featured <em>Menu</em></h2>
+        <p class="section-sub">Crafted with quality, served with warmth.</p>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="menu-tabs reveal-up" role="tablist" aria-label="Menu categories">
+        <button class="tab-btn active" data-cat="all" role="tab" aria-selected="true">All</button>
+        <button class="tab-btn" data-cat="coffee" role="tab" aria-selected="false">Coffee</button>
+        <button class="tab-btn" data-cat="tea" role="tab" aria-selected="false">Tea</button>
+        <button class="tab-btn" data-cat="snacks" role="tab" aria-selected="false">Snacks</button>
+        <button class="tab-btn" data-cat="desserts" role="tab" aria-selected="false">Desserts</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- Coffee -->
+        <article class="menu-card reveal-up" data-cat="coffee">
+          <div class="menu-card-img"><span class="food-emoji">☕</span></div>
+          <div class="menu-card-body">
+            <div class="menu-tag">Coffee</div>
+            <h3>Espresso</h3>
+            <p>Bold, dark, and unapologetic. Our house espresso is the soul of everything we make.</p>
+            <div class="menu-footer"><span class="price">₹80</span><button class="btn-icon ripple" aria-label="Add Espresso">+</button></div>
+          </div>
+        </article>
+        <article class="menu-card reveal-up delay-1" data-cat="coffee">
+          <div class="menu-card-img"><span class="food-emoji">☕</span></div>
+          <div class="menu-card-body">
+            <div class="menu-tag">Coffee</div>
+            <h3>Cappuccino</h3>
+            <p>Silky steamed milk, a double shot, and a dusting of cocoa. Timeless for a reason.</p>
+            <div class="menu-footer"><span class="price">₹120</span><button class="btn-icon ripple" aria-label="Add Cappuccino">+</button></div>
+          </div>
+        </article>
+        <article class="menu-card reveal-up delay-2" data-cat="coffee">
+          <div class="menu-card-img"><span class="food-emoji">🥛</span></div>
+          <div class="menu-card-body">
+            <div class="menu-tag">Coffee</div>
+            <h3>Latte</h3>
+            <p>Smooth, creamy, and gentle. Perfect for those who like their coffee on the softer side.</p>
+            <div class="menu-footer"><span class="price">₹130</span><button class="btn-icon ripple" aria-label="Add Latte">+</button></div>
+          </div>
+        </article>
+        <article class="menu-card reveal-up delay-3" data-cat="coffee">
+          <div class="menu-card-img"><span class="food-emoji">🍫</span></div>
+          <div class="menu-card-body">
+            <div class="menu-tag">Coffee</div>
+            <h3>Mocha</h3>
+            <p>When coffee met chocolate and decided to stay. Rich, indulgent, unforgettable.</p>
+            <div class="menu-footer"><span class="price">₹150</span><button class="btn-icon ripple" aria-label="Add Mocha">+</button></div>
+          </div>
+        </article>
+        <!-- Tea -->
+        <article class="menu-card reveal-up" data-cat="tea">
+          <div class="menu-card-img"><span class="food-emoji">🍵</span></div>
+          <div class="menu-card-body">
+            <div class="menu-tag">Tea</div>
+            <h3>Masala Tea</h3>
+            <p>An ode to tradition — spiced, sweet, and steaming. Just like Nani used to make.</p>
+            <div class="menu-footer"><span class="price">₹60</span><button class="btn-icon ripple" aria-label="Add Masala Tea">+</button></div>
+          </div>
+        </article>
+        <article class="menu-card reveal-up delay-1" data-cat="tea">
+          <div class="menu-card-img"><span class="food-emoji">🍃</span></div>
+          <div class="menu-card-body">
+            <div class="menu-tag">Tea</div>
+            <h3>Green Tea</h3>
+            <p>Light, clean, and calming. A quiet moment in a busy day.</p>
+            <div class="menu-footer"><span class="price">₹70</span><button class="btn-icon ripple" aria-label="Add Green Tea">+</button></div>
+          </div>
+        </article>
+        <!-- Snacks -->
+        <article class="menu-card reveal-up" data-cat="snacks">
+          <div class="menu-card-img"><span class="food-emoji">🥪</span></div>
+          <div class="menu-card-body">
+            <div class="menu-tag">Snacks</div>
+            <h3>Sandwich</h3>
+            <p>Toasted, stacked, and satisfying. Fresh veggies, melted cheese, and real flavour.</p>
+            <div class="menu-footer"><span class="price">₹110</span><button class="btn-icon ripple" aria-label="Add Sandwich">+</button></div>
+          </div>
+        </article>
+        <article class="menu-card reveal-up delay-1" data-cat="snacks">
+          <div class="menu-card-img"><span class="food-emoji">🍔</span></div>
+          <div class="menu-card-body">
+            <div class="menu-tag">Snacks</div>
+            <h3>Burger</h3>
+            <p>Thick, juicy patty with crisp lettuce and our house sauce. A proper burger.</p>
+            <div class="menu-footer"><span class="price">₹160</span><button class="btn-icon ripple" aria-label="Add Burger">+</button></div>
+          </div>
+        </article>
+        <article class="menu-card reveal-up delay-2" data-cat="snacks">
+          <div class="menu-card-img"><span class="food-emoji">🍟</span></div>
+          <div class="menu-card-body">
+            <div class="menu-tag">Snacks</div>
+            <h3>French Fries</h3>
+            <p>Golden, crispy, seasoned just right. The perfect side or a meal on its own.</p>
+            <div class="menu-footer"><span class="price">₹90</span><button class="btn-icon ripple" aria-label="Add French Fries">+</button></div>
+          </div>
+        </article>
+        <!-- Desserts -->
+        <article class="menu-card reveal-up" data-cat="desserts">
+          <div class="menu-card-img"><span class="food-emoji">🍫</span></div>
+          <div class="menu-card-body">
+            <div class="menu-tag">Desserts</div>
+            <h3>Brownie</h3>
+            <p>Dense, fudgy, and warm — served with a scoop of vanilla cream if you're lucky.</p>
+            <div class="menu-footer"><span class="price">₹100</span><button class="btn-icon ripple" aria-label="Add Brownie">+</button></div>
+          </div>
+        </article>
+        <article class="menu-card reveal-up delay-1" data-cat="desserts">
+          <div class="menu-card-img"><span class="food-emoji">🍰</span></div>
+          <div class="menu-card-body">
+            <div class="menu-tag">Desserts</div>
+            <h3>Cheesecake</h3>
+            <p>Velvety, creamy, and just tangy enough. A slice of something wonderful.</p>
+            <div class="menu-footer"><span class="price">₹140</span><button class="btn-icon ripple" aria-label="Add Cheesecake">+</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="why section" id="why" aria-label="Why Choose Royal Cafe">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Our Promise</p>
+        <h2 class="section-heading">Why Royal Cafe<br/><em>Stands Apart</em></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card glass reveal-up">
+          <div class="why-icon">☕</div>
+          <h3>Premium Coffee</h3>
+          <p>Single-origin beans, freshly ground, brewed with intention every single time.</p>
+        </div>
+        <div class="why-card glass reveal-up delay-1">
+          <div class="why-icon">🥐</div>
+          <h3>Fresh Food</h3>
+          <p>Ingredients sourced daily. No shortcuts. What you taste is exactly what it is.</p>
+        </div>
+        <div class="why-card glass reveal-up delay-2">
+          <div class="why-icon">❤️</div>
+          <h3>Cozy Ambience</h3>
+          <p>Warm lighting, comfortable seats, and a space that invites you to stay a while.</p>
+        </div>
+        <div class="why-card glass reveal-up delay-3">
+          <div class="why-icon">🚗</div>
+          <h3>Easy to Find</h3>
+          <p>Right on Alandi–Moshi Road at Destination Ostia. Easy access, plenty of space.</p>
+        </div>
+        <div class="why-card glass reveal-up delay-4">
+          <div class="why-icon">😊</div>
+          <h3>Friendly Staff</h3>
+          <p>We remember your order, your name, and how you take your coffee. We care.</p>
+        </div>
+        <div class="why-card glass reveal-up delay-5">
+          <div class="why-icon">⭐</div>
+          <h3>Highly Rated</h3>
+          <p>4.8 stars on Google. Our guests say it best — come see what they mean.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery section" id="gallery" aria-label="Photo Gallery">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Inside Royal Cafe</p>
+        <h2 class="section-heading">A Glimpse of Our <em>Space</em></h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item large reveal-up" data-lightbox="Gallery photo 1" data-caption="Our signature espresso, pulled to perfection.">
+          <div class="gallery-placeholder g1"><span>☕</span></div>
+          <div class="gallery-overlay"><span class="gallery-zoom">🔍</span></div>
+        </div>
+        <div class="gallery-item reveal-up delay-1" data-lightbox="Gallery photo 2" data-caption="Fresh pastries every morning.">
+          <div class="gallery-placeholder g2"><span>🥐</span></div>
+          <div class="gallery-overlay"><span class="gallery-zoom">🔍</span></div>
+        </div>
+        <div class="gallery-item reveal-up delay-2" data-lightbox="Gallery photo 3" data-caption="Warm corners made for long conversations.">
+          <div class="gallery-placeholder g3"><span>🛋️</span></div>
+          <div class="gallery-overlay"><span class="gallery-zoom">🔍</span></div>
+        </div>
+        <div class="gallery-item tall reveal-up delay-1" data-lightbox="Gallery photo 4" data-caption="Latte art — where craft meets care.">
+          <div class="gallery-placeholder g4"><span>🎨</span></div>
+          <div class="gallery-overlay"><span class="gallery-zoom">🔍</span></div>
+        </div>
+        <div class="gallery-item reveal-up delay-3" data-lightbox="Gallery photo 5" data-caption="Our brownie — dense, fudgy, and irresistible.">
+          <div class="gallery-placeholder g5"><span>🍫</span></div>
+          <div class="gallery-overlay"><span class="gallery-zoom">🔍</span></div>
+        </div>
+        <div class="gallery-item reveal-up delay-4" data-lightbox="Gallery photo 6" data-caption="The bar — where every cup begins.">
+          <div class="gallery-placeholder g6"><span>⚗️</span></div>
+          <div class="gallery-overlay"><span class="gallery-zoom">🔍</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">✕</button>
+    <div class="lightbox-content">
+      <div class="lightbox-img-wrap" id="lightboxImg"></div>
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous">‹</button>
+    <button class="lightbox-nav next" id="lightboxNext" aria-label="Next">›</button>
+  </div>
+
+  <!-- ===== REVIEWS ===== -->
+  <section class="reviews section" id="reviews" aria-label="Customer Reviews">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">What Our Guests Say</p>
+        <h2 class="section-heading">4.8★ on Google<br/><em>6+ Reviews</em></h2>
+      </div>
+      <div class="review-slider-wrap reveal-up">
+        <div class="review-slider" id="reviewSlider">
+          <div class="review-card active">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <blockquote>"Wonderful coffee and such a peaceful atmosphere. It's become my go-to spot before work. Highly recommend the cappuccino."</blockquote>
+            <div class="reviewer">
+              <div class="reviewer-avatar">A</div>
+              <div>
+                <strong>Amit K.</strong>
+                <p>Google Review</p>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <blockquote>"Great place to spend time with friends. The food is fresh, the staff is warm, and the vibe is just right. Will definitely be back."</blockquote>
+            <div class="reviewer">
+              <div class="reviewer-avatar">P</div>
+              <div>
+                <strong>Priya S.</strong>
+                <p>Google Review</p>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <blockquote>"Stumbled upon Royal Cafe while passing through Moshi and I'm so glad I did. The mocha was absolutely divine. Clean, quiet, and comfortable."</blockquote>
+            <div class="reviewer">
+              <div class="reviewer-avatar">R</div>
+              <div>
+                <strong>Rahul M.</strong>
+                <p>Google Review</p>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <blockquote>"Best masala tea in the area, hands down. The sandwich was fresh and the brownie was still warm. Lovely little cafe — hidden gem!"</blockquote>
+            <div class="reviewer">
+              <div class="reviewer-avatar">S</div>
+              <div>
+                <strong>Sneha D.</strong>
+                <p>Google Review</p>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <blockquote>"Very cozy interiors, quick service, and reasonable prices. The latte art is gorgeous. A cafe that actually cares about quality."</blockquote>
+            <div class="reviewer">
+              <div class="reviewer-avatar">V</div>
+              <div>
+                <strong>Vikram J.</strong>
+                <p>Google Review</p>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <blockquote>"A refreshing find in Pimpri-Chinchwad. My whole team loves meeting here. The ambience is calm, the coffee is excellent, and every visit feels special."</blockquote>
+            <div class="reviewer">
+              <div class="reviewer-avatar">N</div>
+              <div>
+                <strong>Neha R.</strong>
+                <p>Google Review</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="review-controls">
+          <button class="review-btn" id="reviewPrev" aria-label="Previous review">‹</button>
+          <div class="review-dots" id="reviewDots"></div>
+          <button class="review-btn" id="reviewNext" aria-label="Next review">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VISIT US ===== -->
+  <section class="visit section" id="visit" aria-label="Visit Us">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Come See Us</p>
+        <h2 class="section-heading">Find Royal Cafe</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-info reveal-left">
+          <div class="visit-block">
+            <div class="visit-icon">📍</div>
+            <div>
+              <h3>Address</h3>
+              <address>
+                Destination Ostia, Alandi – Moshi Rd,<br/>
+                Moshi Gaon, Moshi,<br/>
+                Pimpri-Chinchwad, Maharashtra 412105
+              </address>
+            </div>
+          </div>
+          <div class="visit-block">
+            <div class="visit-icon">🕐</div>
+            <div>
+              <h3>Opening Hours</h3>
+              <table class="hours-table">
+                <tr><td>Mon – Fri</td><td>7:00 AM – 10:00 PM</td></tr>
+                <tr><td>Saturday</td><td>8:00 AM – 11:00 PM</td></tr>
+                <tr><td>Sunday</td><td>8:00 AM – 9:00 PM</td></tr>
+              </table>
+            </div>
+          </div>
+          <div class="visit-block">
+            <div class="visit-icon">📞</div>
+            <div>
+              <h3>Phone</h3>
+              <a href="tel:+919999999999">+91 99999 99999</a>
+            </div>
+          </div>
+          <div class="visit-block">
+            <div class="visit-icon">✉️</div>
+            <div>
+              <h3>Email</h3>
+              <a href="mailto:hello@royalcafe.in">hello@royalcafe.in</a>
+            </div>
+          </div>
+        </div>
+        <div class="visit-map reveal-right">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.123456789!2d73.8567!3d18.6298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9e6b1234567%3A0xabcdef1234567890!2sMoshi%2C%20Pimpri-Chinchwad%2C%20Maharashtra%20412105!5e0!3m2!1sen!2sin!4v1234567890"
+            width="100%"
+            height="100%"
+            style="border:0; border-radius: 16px;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Royal Cafe Location on Google Maps"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact" aria-label="Contact Us">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Get in Touch</p>
+        <h2 class="section-heading">We'd Love to <em>Hear From You</em></h2>
+        <p class="section-sub">Have a question, a suggestion, or just want to say hello? Drop us a note.</p>
+      </div>
+      <div class="contact-form-wrap reveal-up glass">
+        <form class="contact-form" id="contactForm" novalidate aria-label="Contact form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Rahul Sharma" autocomplete="name" required />
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="rahul@example.com" autocomplete="email" required />
+              <span class="form-error" id="emailError"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone (optional)</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel" />
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us anything…" required></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary ripple btn-full">Send Message</button>
+        </form>
+        <div class="form-success" id="formSuccess" hidden>
+          <div class="success-icon">✅</div>
+          <h3>Message Sent!</h3>
+          <p>Thank you for reaching out. We'll get back to you shortly over a cup of coffee ☕</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo" aria-label="Royal Cafe Home">
+            <span class="logo-icon">☕</span>
+            <span class="logo-text">Royal Cafe</span>
+          </a>
+          <p>Where every cup tells a story. Visit us in Moshi, Pimpri-Chinchwad.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram" class="social-link">📸</a>
+            <a href="#" aria-label="Facebook" class="social-link">📘</a>
+            <a href="#" aria-label="WhatsApp" class="social-link">💬</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-address">
+          <h4>Address</h4>
+          <address>
+            Destination Ostia,<br/>
+            Alandi – Moshi Rd,<br/>
+            Moshi Gaon, Moshi,<br/>
+            Pimpri-Chinchwad,<br/>
+            Maharashtra 412105
+          </address>
+        </div>
+        <div class="footer-hours">
+          <h4>Opening Hours</h4>
+          <table>
+            <tr><td>Mon – Fri</td><td>7:00 AM – 10:00 PM</td></tr>
+            <tr><td>Saturday</td><td>8:00 AM – 11:00 PM</td></tr>
+            <tr><td>Sunday</td><td>8:00 AM – 9:00 PM</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Royal Cafe. All rights reserved.</p>
+        <p>Made with ☕ in Moshi</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
